@@ -1,38 +1,9 @@
 import "bootstrap/dist/css/bootstrap.min.css";
-
+import Navbar from "./components/Navbar";
 function App() {
   return (
     <>
-  <nav className="navbar navbar-expand-lg navbar-dark bg-dark px-4 fixed-top">
-      <a className="navbar-brand" href="#">Tanvee</a>
-
-      {/* Toggle Button */}
-      <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" >
-       <span className="navbar-toggler-icon"></span>
-       </button>
-
-    {/* Collapsible Menu */}
-    <div className="collapse navbar-collapse" id="navbarNav">
-      <ul className="navbar-nav ms-auto text-center mx-3">
-       <li className="nav-item">
-       <a className="nav-link" href="#about">About</a>
-       </li>
-       <li className="nav-item">
-        <a className="nav-link" href="#skills">Skills</a>
-       </li>
-       <li className="nav-item">
-        <a className="nav-link" href="#projects">Projects</a>
-       </li>
-       <li className="nav-item">
-        <a className="nav-link" href="#contact">Contact</a>
-       </li>
-       <li className="nav-item">
-        <a className="nav-link" href="/Tanvee_Waikar_Resume.pdf" download>Resume</a>
-       </li>
-      </ul>
-    </div>
-  </nav>
-
+    <Navbar/>
       {/* Hero Section */}
       <div className="container text-center my-5">
         <h1>Hi, I'm Tanvee 👋</h1>
