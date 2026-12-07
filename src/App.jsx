@@ -1,43 +1,13 @@
 import "bootstrap/dist/css/bootstrap.min.css";
+import "./App.css";
 import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+
 function App() {
   return (
     <>
-    <Navbar/>
-      {/* Hero Section */}
-      <div className="container text-center my-5">
-        <h1>Hi, I'm Tanvee 👋</h1>
-        <h3>Frontend Developer | React Developer</h3>
-        <p>
-          I build responsive and user-friendly web applications using React and
-          MERN stack.
-        </p>
-        <a href="/Tanvee_Waikar_Resume.pdf" className="btn btn-primary mt-3" download>
-        Download Resume
-        </a>
-      </div>
-
-      {/* About */}
-      <div className="container my-5" id="about">
-        <h2>About Me</h2>
-        <p>
-          I am an IT Engineering student passionate about frontend development.
-          I have experience in building full-stack applications using MERN stack
-          and currently improving my skills in SQL and Jquery.
-        </p>
-      </div>
-
-      {/* Skills */}
-      <div className="container my-5" id="skills">
-        <h2>Skills</h2>
-        <div className="row">
-          {["HTML","CSS","JavaScript","React","Bootstrap","Node.js","MongoDB","Python"].map((skill) => (
-            <div className="col-md-3 mb-3" key={skill}>
-              <div className="card p-3 skill-card text-center">{skill}</div>
-            </div>
-          ))}
-        </div>
-      </div>
+    <Navbar />
+    <Hero />
 
       {/* Projects */}
       <div className="container my-5" id="projects">
