@@ -2,113 +2,29 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import About from "./components/About";
+import Skills from "./components/Skills";
+import Projects from "./components/Projects";
+import Experience from "./components/Experience";
+import Education from "./components/Education";
+import Achievements from "./components/Achievements";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 function App() {
   return (
     <>
     <Navbar />
     <Hero />
-
-      {/* Projects */}
-      <div className="container my-5" id="projects">
-        <h2>Projects</h2>
-        <div className="row">
-          {/* Pizza Craft */}
-          <div className="col-md-4 mb-4">
-            <div className="card p-3 h-100">
-              <h4>Pizza Craft</h4>
-              <p>
-                MERN stack pizza customization app with authentication, admin
-                dashboard, and order system.
-              </p>
-              <div id="pizzaCarousel" className="carousel slide" data-bs-ride="carousel">
-              <div className="carousel-inner">
-
-              <div className="carousel-item active">
-                <img src="/images/pizza-one.png" className="d-block w-100 project-img" />
-              </div>
-
-              <div className="carousel-item">
-              <img src="/images/pizza-two.png" className="d-block w-100 project-img" />
-              </div>
-
-              <div className="carousel-item">
-              <img src="/images/pizza-three.png" className="d-block w-100 project-img" />
-              </div>
-
-              <div className="carousel-item">
-              <img src="/images/pizza-four.png" className="d-block w-100 project-img" />
-              </div>
-            </div>
-            {/* Previous Button */} 
-            <button className="carousel-control-prev" type="button" data-bs-target="#pizzaCarousel" data-bs-slide="prev">
-            <span className="carousel-control-prev-icon"></span>
-            </button>
-
-            {/* Next Button */}
-            <button className="carousel-control-next" type="button" data-bs-target="#pizzaCarousel" data-bs-slide="next">
-            <span className="carousel-control-next-icon"></span>
-            </button>
-          </div>
-             <div className="mt-auto">
-                <a href="https://pizza-craft-sigma.vercel.app/pizza" target="_blank">Live Demo</a>
-                <br />
-                <a href="https://github.com/tanveewaikar/OIBSIP" target="_blank"> GitHub</a>
-              </div>
-            </div>
-          </div>
-
-          {/* TextUtils */}
-          <div className="col-md-4 mb-4">
-            <div className="card p-3 h-100">
-              <h4>TextUtils</h4>
-              <p>
-                React app for text manipulation like uppercase, lowercase, and
-                word count.
-              </p>
-              <img src="/images/textutils.png" className="d-block w-100 project-img" />
-              <div className="mt-auto">
-                 <a href="https://tanveewaikar.github.io/textutils/#/" target="_blank"> Live Demo</a>
-                 <br />
-                 <a href="https://github.com/tanveewaikar/textutils" target="_blank" > GitHub</a>
-              </div>
-            </div>
-          </div>
-
-          {/* Life Receipts */}
-          <div className="col-md-4 mb-4">
-            <div className="card p-3 h-100">
-              <h4>Life Receipts</h4>
-              <p>
-                Final year project for tracking daily productivity and habits.
-              </p>
-              <img src="/images/life-Receipt-one.png" className="d-block w-100 project-img"/>
-              <div className="mt-auto">
-                 <a href="https://life-receipt-backend.onrender.com/" target="_blank"> Live Demo</a>
-                 <br />
-                 <a href="https://github.com/siddhiii07/Life-Receipt" target="_blank" > GitHub</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Contact */}
-      <div className="container my-5 text-center" id="contact">
-        <h2>Contact</h2>
-        <p>Email: tanveewaikar1311@gmail.com</p>
-        <p>
-          <a href="https://github.com/tanveewaikar" target="_blank">GitHub: https://github.com/tanveewaikar</a>
-        </p>
-        <p>
-          <a href="https://www.linkedin.com/in/tanvee-waikar-a32613369" target="_blank">LinkedIn: https://www.linkedin.com/in/tanvee-waikar-a32613369</a>
-        </p>
-      </div>
-
-      {/* Footer */}
-      <footer className="bg-dark text-white text-center p-3">
-        © 2026 Tanvee Waikar
-      </footer>
+    <About />
+    <Skills />
+    <Projects />
+    <Experience />
+    <Education />
+    <Achievements />
+    <Contact />
+    <Footer />
+    
     </>
   );
 }

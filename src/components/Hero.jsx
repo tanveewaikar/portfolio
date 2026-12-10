@@ -4,7 +4,9 @@ function Hero() {
     <section id="home" className="hero-section">
       <div className="container">
         <div className="row align-items-center min-vh-100">
-          <div className="col-lg-8">
+
+          {/* Left Side - Introduction */}
+          <div className="col-lg-7">
             <p className="hero-greeting">
               HELLO, WELCOME TO MY PORTFOLIO
             </p>
@@ -53,7 +55,7 @@ function Hero() {
                 LinkedIn
               </a>
 
-              <a 
+              <a
                 href="https://www.naukri.com/mnjuser/profile?id=&altresid"
                 target="_blank"
                 rel="noreferrer"
@@ -62,6 +64,18 @@ function Hero() {
               </a>
             </div>
           </div>
+
+          {/* Right Side - Profile Picture */}
+          <div className="col-lg-5 text-center">
+            <div className="hero-image-wrapper">
+              <img
+                src="/images/profile.png"
+                alt="Tanvee Waikar - Full Stack Developer"
+                className="hero-profile-image"
+              />
+            </div>
+          </div>
+
         </div>
       </div>
     </section>

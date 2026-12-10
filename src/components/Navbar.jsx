@@ -6,6 +6,8 @@ function Navbar() {
     ["Skills", "skills"],
     ["Projects", "projects"],
     ["Experience", "experience"],
+    ["Education", "education"],
+    ["Achievements", "achievements"],
     ["Contact", "contact"],
   ];
 
